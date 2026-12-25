@@ -23,7 +23,7 @@ const Video = () => {
 
     const categringData ={
         img: chefimage,
-        title : "Categring",
+        title : "Catering",
         para : "Get the best food for any occasions and gatherings"
     }
 

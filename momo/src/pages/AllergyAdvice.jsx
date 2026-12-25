@@ -1,5 +1,4 @@
 import React from 'react'
-import Navbar from '../component/NavBAr';
 import "./AllergyAdvice.css"
 import serviceimg from "../Image/Group 8 (1).png"
 import { Card } from 'react-bootstrap'
@@ -13,9 +12,6 @@ import oval2 from "../Image/Vector (2).png"
 function Advice() {
   return (
     <div>
-      <div>
-        <Navbar/>
-      </div>
       <div className='mainallergyheader'>
         <div className='header'>
           <h1 className='color3'>Allergy Advices</h1>

@@ -1,5 +1,4 @@
 import React from 'react'
-import Navbar from '../component/NavBAr';
 import "./contact.css"
 import { Card, CardBody } from 'react-bootstrap'
 import { FaLocationDot } from "react-icons/fa6";
@@ -11,10 +10,7 @@ import Footer from './footer';
 function Contact() {
   return (
     <div>
-      <div>
-        <Navbar/>
-      </div>
-    <div className='contactheader'>
+      <div className='contactheader'>
       <h2 className='color3'>Our Contact</h2>
     </div>
     <div className='contactdesc'>

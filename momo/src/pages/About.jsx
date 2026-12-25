@@ -1,5 +1,4 @@
 import React from 'react'
-import Navbar from '../component/NavBAr.jsx';
 import "./About.css"
 import about from "../Image/Group 8 (1).png"
 import processimg from "../Image/Image (1).png"
@@ -23,10 +22,7 @@ import Footer from "./footer.jsx";
 function About() {
   return (
     <div>
-      <div>
-        <Navbar/>
-      </div>
-    <div className='headerabout' >
+      <div className='headerabout' >
       <div className='about' >
         <h1 className='color3'>About Us</h1>
       </div>

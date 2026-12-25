@@ -1,5 +1,4 @@
 import React from 'react'
-import Navbar from '../component/NavBAr'
 
 import serviceimg from "../Image/Group 8 (1).png"
 import dineus from "../Image/Image (5).png"
@@ -14,9 +13,6 @@ import Footer from './footer'
 function Service() {
   return (
     <div>
-        <div>
-          <Navbar/>
-        </div>
       <div className="service-header">
         <div className="ser-vice">
           <h1 className='color3'>Our Services</h1>
@@ -50,7 +46,7 @@ function Service() {
           <div>
           <img src={party} alt="" />
           <h2>Private Party</h2>
-          <p className='color2'>We have a private hall For party <br />We organize pool party eveey saturday <br />Can get private chef for special order.</p>
+          <p className='color2'>We have a private hall For party <br />We organize pool party every saturday <br />Can get private chef for special order.</p>
           </div>
           <div style={{display:'flex', gap:'1rem'}}>
             <div>
@@ -75,8 +71,8 @@ function Service() {
         <div>
           <div>
           <img src={catering} alt="" />
-          <h2>Categring</h2>
-          <p className='color2'>We have a best catering services  <br /> WHere we can handle about 300 people on our spaceous halls <br />Price is accoridng to Menu.</p>
+          <h2>Catering</h2>
+          <p className='color2'>We have a best catering services  <br /> where we can handle about 300 people on our spacious halls <br />Price is according to Menu.</p>
           </div>
           <div style={{display:'flex', gap:'1rem'}}>
             <div>

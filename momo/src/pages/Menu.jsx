@@ -1,5 +1,4 @@
 import React from 'react';
-import Navbar from '../component/NavBAr.jsx';
 import "./menu.css";
 import "../App.css"
 import scan from "../Image/Scan.png";
@@ -12,9 +11,6 @@ import Footer from "./footer";
 function Menu() {
   return (
     <div>
-      <div>
-        <Navbar/>
-      </div>
       <div className="menuheader">
         <h1 className='color3'>Our Menu</h1>
       </div>

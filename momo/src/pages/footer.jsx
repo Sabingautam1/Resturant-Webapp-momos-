@@ -14,7 +14,7 @@ const Footer = () => {
           <img className='w-10 h-10 mr-2' src={Logo} alt='momo'></img>
         </div>
         <p className='text-sm text-gray-600'>
-          One of the best in town .let us give a change to serve you.</p>
+          One of the best in town. Give us a chance to serve you.</p>
       </div>
 
       {/* Section for "Menu" with list of links */}
